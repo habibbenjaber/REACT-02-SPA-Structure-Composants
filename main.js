@@ -10,7 +10,6 @@
  */
 
 import App from './App.js';
-
 const root = document.getElementById('root');
-const renduApp = App();
+const renduApp = App()
 root.appendChild(renduApp);

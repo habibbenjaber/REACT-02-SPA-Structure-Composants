@@ -7,14 +7,17 @@
  * - Orchestre les composants de l’application
  * - Retourne le contenu principal à injecter dans la balise "root" : 
  */
+import Entete from "./composants/Entete.js";
+import PiedPage from "./composants/PiedPage.js";
 
 export default function App() {
     const renduApp = document.createElement("div");
 
-    renduApp.innerHTML = "\
-        <h1>Application SPA</h1>\
-        <p>Structure SPA basée sur les composants</p>\
-        ";
+    const renduEntete = Entete();
+    const renduPiedPage = PiedPage();
+
+    renduApp.appendChild(renduEntete);
+    renduApp.appendChild(renduPiedPage);
 
     //Rendu du composant App
     return renduApp;
