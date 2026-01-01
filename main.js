@@ -9,7 +9,7 @@
  * - Assure le lien entre la page HTML et le code JavaScript
  */
 
-import App from './App.js';
+import { App } from './App.js';
 const root = document.getElementById('root');
 const renduApp = App()
 root.appendChild(renduApp);

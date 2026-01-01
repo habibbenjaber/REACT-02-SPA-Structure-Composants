@@ -5,13 +5,17 @@
  * Lorsque l'utilisateur sélectionne une page dans la barre de navigation, le contenu de
  * `PageConteneur` est mis à jour pour afficher la page correspondante.
  */
+
+import BarreNavigation from "./BarreNav.js";
+
 export default function Entete() {
     //----- 1.. Créer l'élément HTML <div> #entete 
-    let divEntete = document.createElement('div');
+    const divEntete = document.createElement('div');
     divEntete.id = "entete";
 
     //----- 2.. Comtemu de l'entete
-    divEntete.innerHTML = "Contenu de l'en-tête ";
+    const renduBarreNav = BarreNavigation();
+    divEntete.appendChild(renduBarreNav);
 
     //----- 4.. Rendu de la fonction Entete 
     return divEntete;
